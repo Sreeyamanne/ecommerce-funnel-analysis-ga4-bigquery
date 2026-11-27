@@ -1,3 +1,4 @@
+-- Strict funnel by device category (a user can appear under more than one device)
 with event_min as (select user_pseudo_id, device.category as device_category, MIN(IF(event_name = 'view_item', event_timestamp, NULL))as t_view,
 MIN(IF(event_name = 'add_to_cart', event_timestamp, NULL))as t_cart,
 MIN(IF(event_name ='begin_checkout', event_timestamp, NULL)) as t_checkout,
