@@ -1,3 +1,4 @@
+-- Diagnostic: why the simple and strict funnels differ (missing or out-of-order events)
 WITH per_user AS (
   SELECT user_pseudo_id,
          MIN(IF(event_name = 'view_item', event_timestamp, NULL)) AS t_view,
