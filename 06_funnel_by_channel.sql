@@ -1,3 +1,4 @@
+-- Strict funnel by channel; each user's channel = medium on their first event
 with event_min as (select user_pseudo_id, ARRAY_AGG(traffic_source.medium IGNORE NULLS ORDER BY event_timestamp LIMIT 1)[SAFE_OFFSET(0)] as channel, MIN(IF(event_name = 'view_item', event_timestamp, NULL))as t_view,
 MIN(IF(event_name = 'add_to_cart', event_timestamp, NULL))as t_cart,
 MIN(IF(event_name ='begin_checkout', event_timestamp, NULL)) as t_checkout,
