@@ -1,3 +1,4 @@
+-- Simple funnel: distinct users who did each step, in any order
 with event_count as (select count(DISTINCT IF(event_name = 'view_item', user_pseudo_id , NULL)) AS viewed, 
        count(DISTINCT IF(event_name = 'add_to_cart', user_pseudo_id, NULL)) AS carted,
        count(DISTINCT IF(event_name = 'begin_checkout', user_pseudo_id, NULL)) AS checkout,
