@@ -1,0 +1,9 @@
+funnel_type,step_order,step,users,pct_of_viewed,pct_of_previous_step
+Simple (any order),1,Viewed item,61252,100.0,
+Simple (any order),2,Added to cart,12545,20.48,20.48
+Simple (any order),3,Began checkout,9715,15.86,77.44
+Simple (any order),4,Purchased,4419,7.21,45.49
+Strict (in order),1,Viewed item,61252,100.0,
+Strict (in order),2,Added to cart,12536,20.47,20.47
+Strict (in order),3,Began checkout,4729,7.72,37.72
+Strict (in order),4,Purchased,2637,4.31,55.76
