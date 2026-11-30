@@ -1,0 +1,10 @@
+segment_type,segment,viewed,carted,checkout,purchased,view_to_cart_pct,cart_to_checkout_pct,checkout_to_purchase_pct,overall_pct,low_sample_flag,note
+Device,desktop,36323,7375,2758,1512,20.3,37.4,54.82,4.16,N,
+Device,mobile,24810,5142,1948,1111,20.73,37.88,57.03,4.48,N,
+Device,tablet,1443,276,103,59,19.13,37.32,57.28,4.09,Y,
+Channel,organic,22689,4488,1677,936,19.78,37.37,55.81,4.13,N,
+Channel,(none),14491,3092,1149,628,21.34,37.16,54.66,4.33,N,direct traffic (no medium)
+Channel,<Other>,10262,2120,811,438,20.66,38.25,54.01,4.27,N,placeholder value
+Channel,referral,9443,1931,739,421,20.45,38.27,56.97,4.46,N,
+Channel,cpc,3118,597,225,130,19.15,37.69,57.78,4.17,N,
+Channel,(data deleted),1249,308,128,84,24.66,41.56,65.63,6.73,Y,placeholder value

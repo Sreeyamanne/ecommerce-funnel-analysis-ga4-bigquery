@@ -1,0 +1,37 @@
+segment_type,segment,step_order,step,users,pct_of_viewed
+Device,desktop,1,Viewed item,36323,100.0
+Device,desktop,2,Added to cart,7375,20.3
+Device,desktop,3,Began checkout,2758,7.59
+Device,desktop,4,Purchased,1512,4.16
+Device,mobile,1,Viewed item,24810,100.0
+Device,mobile,2,Added to cart,5142,20.73
+Device,mobile,3,Began checkout,1948,7.85
+Device,mobile,4,Purchased,1111,4.48
+Device,tablet,1,Viewed item,1443,100.0
+Device,tablet,2,Added to cart,276,19.13
+Device,tablet,3,Began checkout,103,7.14
+Device,tablet,4,Purchased,59,4.09
+Channel,organic,1,Viewed item,22689,100.0
+Channel,organic,2,Added to cart,4488,19.78
+Channel,organic,3,Began checkout,1677,7.39
+Channel,organic,4,Purchased,936,4.13
+Channel,(none),1,Viewed item,14491,100.0
+Channel,(none),2,Added to cart,3092,21.34
+Channel,(none),3,Began checkout,1149,7.93
+Channel,(none),4,Purchased,628,4.33
+Channel,<Other>,1,Viewed item,10262,100.0
+Channel,<Other>,2,Added to cart,2120,20.66
+Channel,<Other>,3,Began checkout,811,7.9
+Channel,<Other>,4,Purchased,438,4.27
+Channel,referral,1,Viewed item,9443,100.0
+Channel,referral,2,Added to cart,1931,20.45
+Channel,referral,3,Began checkout,739,7.83
+Channel,referral,4,Purchased,421,4.46
+Channel,cpc,1,Viewed item,3118,100.0
+Channel,cpc,2,Added to cart,597,19.15
+Channel,cpc,3,Began checkout,225,7.22
+Channel,cpc,4,Purchased,130,4.17
+Channel,(data deleted),1,Viewed item,1249,100.0
+Channel,(data deleted),2,Added to cart,308,24.66
+Channel,(data deleted),3,Began checkout,128,10.25
+Channel,(data deleted),4,Purchased,84,6.73

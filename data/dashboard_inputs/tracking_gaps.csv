@@ -1,0 +1,6 @@
+issue,users,base_group,base_users,pct_of_base
+Checkout with no add_to_cart event,4058,Users who began checkout,9715,41.77
+First add_to_cart after first checkout,927,Users who began checkout,9715,9.54
+Checkout with no view_item event,78,Users who began checkout,9715,0.8
+Add_to_cart with no view_item event,6,Users who added to cart,12545,0.05
+Add_to_cart before first view_item,3,Users who added to cart,12545,0.02
