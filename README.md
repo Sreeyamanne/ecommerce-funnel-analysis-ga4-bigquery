@@ -6,7 +6,7 @@ I analysed 4.3 million events from an online store in BigQuery to measure the sh
 
 **Dashboard:** https://public.tableau.com/app/profile/sreeya.manne/viz/EcommerceFunnelAnalysis_17960394713920/Dashboard1
 
-<img width="2046" height="1774" alt="image" src="https://github.com/user-attachments/assets/ed37a4d6-57af-4ff3-a903-79961009b6f8" />
+<img width="2040" height="1788" alt="image" src="https://github.com/user-attachments/assets/5613c8bb-a762-4192-b626-f4b5f94ab81d" />
 
 ## Key findings
 
