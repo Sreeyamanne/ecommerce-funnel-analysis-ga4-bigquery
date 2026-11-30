@@ -148,4 +148,4 @@ images/ dashboard screenshots
 
 ## Author
 
-Sreeya, working towards a product/data analyst role. https://www.linkedin.com/in/sreeya-manne-599a6a238/ | `<your-github-profile-url>`
+Sreeya, working towards a product/data analyst role. https://www.linkedin.com/in/sreeya-manne-599a6a238/ | https://github.com/Sreeyamanne
