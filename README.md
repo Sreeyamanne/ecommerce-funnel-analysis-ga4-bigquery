@@ -4,7 +4,7 @@
 
 I analysed 4.3 million events from an online store in BigQuery to measure the shopping funnel (view item, add to cart, begin checkout, purchase), compare it across devices and channels, and check how much the data itself can be trusted.
 
-**Dashboard:** https://public.tableau.com/app/profile/sreeya.manne/viz/EcommerceFunnelAnalysis_17960394713920/Dashboard1?publish=yes
+**Dashboard:** https://public.tableau.com/app/profile/sreeya.manne/viz/EcommerceFunnelAnalysis_17960394713920/Dashboard1
 
 <img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/64c1220c-e332-4bab-ab39-521b5733dce5" />
 <img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/1f78b3d6-bd9a-4811-8f6d-fbe5e27687e2" />
@@ -148,4 +148,4 @@ images/ dashboard screenshots
 
 ## Author
 
-Sreeya, working towards a product/data analyst role. `<your-linkedin-url>` | `<your-github-profile-url>`
+Sreeya, working towards a product/data analyst role. https://www.linkedin.com/in/sreeya-manne-599a6a238/ | `<your-github-profile-url>`
